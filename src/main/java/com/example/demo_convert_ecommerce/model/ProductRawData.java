@@ -11,6 +11,7 @@ import java.util.List;
 public class ProductRawData {
     private String title;
     private String price;
+    private String originalPrice;
     private List<String> imageUrls;
     private String descriptionHtml;
     private List<String> variants;
